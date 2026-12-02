@@ -1,1 +1,2 @@
-"# Tubes_IlmuData_Kel4" 
+"# Cara Jalanin requirements" 
+pip install -r requirements.txt
